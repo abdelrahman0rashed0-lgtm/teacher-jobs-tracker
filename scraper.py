@@ -90,6 +90,7 @@ def linkedin():
             l = g(".job-search-card__location") + (" (Remote)" if extra else "")
             res.append(job("LinkedIn", t.get_text(), a["href"], g(".base-search-card__subtitle"), l, tm.get("datetime", "") if tm else ""))
         time.sleep(2)
+    print("LinkedIn refused", bad, "of", len(q), "queries")
     if bad == len(q):
         raise RuntimeError("all queries refused")
     return res
@@ -110,6 +111,7 @@ def bayt():
 
 def tes():
     res, u = [], "https://www.tes.com/jobs/browse/{}-teaching-and-lecturing-saudi-arabia"
+    print("TES links", [a.get("href", "")[:80] for a in get(u.format("chemistry")).select("a[href]")][-45:])
     for s in ("chemistry", "physics", "science"):
         for a in get(u.format(s)).select("a[href*='/jobs/vacancy/']"):
             box = a.find_parent(["article", "li"]) or a.parent
@@ -152,7 +154,7 @@ def telegram():
     return res
 
 
-SOURCES = {"LinkedIn": linkedin, "Bayt": bayt, "TES": tes, "Teach Away": teachaway, "Telegram": telegram}
+SOURCES = {"LinkedIn": linkedin, "TES": tes, "Teach Away": teachaway, "Telegram": telegram}
 
 
 def md(s):  # untrusted text going into an issue: no mentions, links or markup
@@ -174,6 +176,8 @@ def main():
             status[name] = dict(ok=False, error=f"{type(e).__name__}: {str(e)[:110]}", at=stamp)
             fit = []
         print(name, status[name])
+        if status[name]["ok"]:
+            print("  ", [r["title"][:60] + " / " + r["location"] for r in raw][:45])
         for c in fit:
             if c["url"] in known or sig(c) in sigs:
                 continue
@@ -189,7 +193,7 @@ def main():
     if alert:
         L = [f"- **{md(j['title'])}** · {md(j['company'] or j['source'])} · {md(j['location'] or j['mode'])}\n  {' و'.join(j['subjects'])} · {j['mode']} · {j['gender']} · {j['source']}\n  {j['url']}" for j in alert[:40]]
         Path("alert.md").write_text("\n".join(L), "utf8")
-        Path("alert_title.txt").write_text(f"🔔 {len(alert)} وظيفة جديدة: كيمياء / فيزياء / علوم", "utf8")
+        Path("alert_title.txt").write_text(f"🔔 وظائف جديدة ({len(alert)}): كيمياء / فيزياء / علوم", "utf8")
     print("new", len(new), "alert", len(alert), "total", len(jobs))
 
 
