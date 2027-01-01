@@ -73,6 +73,8 @@ def linkedin():
     res = []
     q = [(k, "Riyadh, Saudi Arabia", "") for k in ("chemistry teacher", "physics teacher", "science teacher", "معلم كيمياء", "معلم فيزياء")]
     q += [(k, c, "&f_WT=2") for k in ("chemistry tutor", "physics tutor") for c in ("Saudi Arabia", "United Arab Emirates", "Kuwait", "Qatar")]
+    slot = int(NOW.timestamp() // 1800) * 2  # two queries per run, in rotation, to stay within the rate limit
+    q = [q[(slot + i) % len(q)] for i in (0, 1)]
     bad = 0
     for kw, loc, extra in q:
         try:
@@ -93,32 +95,6 @@ def linkedin():
     print("LinkedIn refused", bad, "of", len(q), "queries")
     if bad == len(q):
         raise RuntimeError("all queries refused")
-    return res
-
-
-def bayt():
-    res = []
-    for slug in ("chemistry-teacher", "physics-teacher", "science-teacher"):
-        u = f"https://www.bayt.com/en/saudi-arabia/jobs/{slug}-jobs-in-riyadh/"
-        for li in get(u).select("li[data-js-job]"):
-            a = li.select_one("h2 a")
-            if a:
-                txt = li.get_text(" ")
-                res.append(job("Bayt", a.get_text(), urljoin(u, a["href"]), location="Riyadh", text=txt))
-        time.sleep(2)
-    return res
-
-
-def tes():
-    res, u = [], "https://www.tes.com/jobs/browse/{}-teaching-and-lecturing-saudi-arabia"
-    print("TES links", [a.get("href", "")[:80] for a in get(u.format("chemistry")).select("a[href]")][-45:])
-    for s in ("chemistry", "physics", "science"):
-        for a in get(u.format(s)).select("a[href*='/jobs/vacancy/']"):
-            box = a.find_parent(["article", "li"]) or a.parent
-            txt = box.get_text(" ")
-            loc = "Riyadh" if re.search("riyadh", txt, re.I) else "Saudi Arabia"
-            res.append(job("TES", a.get_text() or a.get("aria-label", ""), urljoin("https://www.tes.com", a["href"]), location=loc, text=txt))
-        time.sleep(1)
     return res
 
 
@@ -154,7 +130,7 @@ def telegram():
     return res
 
 
-SOURCES = {"LinkedIn": linkedin, "TES": tes, "Teach Away": teachaway, "Telegram": telegram}
+SOURCES = {"LinkedIn": linkedin, "Teach Away": teachaway, "Telegram": telegram}
 
 
 def md(s):  # untrusted text going into an issue: no mentions, links or markup
@@ -176,8 +152,6 @@ def main():
             status[name] = dict(ok=False, error=f"{type(e).__name__}: {str(e)[:110]}", at=stamp)
             fit = []
         print(name, status[name])
-        if status[name]["ok"]:
-            print("  ", [r["title"][:60] + " / " + r["location"] for r in raw][:45])
         for c in fit:
             if c["url"] in known or sig(c) in sigs:
                 continue
