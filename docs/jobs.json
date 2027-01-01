@@ -1,22 +1,23 @@
 {
- "updated": "2027-01-01T13:21:58Z",
+ "updated": "2027-01-01T20:55:01Z",
  "sources": {
   "LinkedIn": {
-   "ok": false,
-   "error": "RuntimeError: all queries refused",
-   "at": "2027-01-01T13:21:58Z"
+   "ok": true,
+   "seen": 15,
+   "fit": 2,
+   "at": "2027-01-01T20:55:01Z"
   },
   "Teach Away": {
    "ok": true,
    "seen": 41,
    "fit": 3,
-   "at": "2027-01-01T13:21:58Z"
+   "at": "2027-01-01T20:55:01Z"
   },
   "Telegram": {
    "ok": true,
    "seen": 40,
    "fit": 0,
-   "at": "2027-01-01T13:21:58Z"
+   "at": "2027-01-01T20:55:01Z"
   }
  },
  "jobs": [
@@ -64,6 +65,36 @@
    "gender": "غير محدد",
    "summary": "Middle School Science Teacher Advanced Education Company الرياض, Saudi Arabia December 18, 2026 Start: Ongoing $2.5K – $3.75K / mo High-school science covering Biology, Chemistry and Physics. Housing, transportation, medical insurance and yearly return tickets",
    "found": "2027-01-01T13:21:58Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Teacher of Chemistry & Science",
+   "url": "https://qa.linkedin.com/jobs/view/teacher-of-chemistry-science-at-nord-anglia-education-4497789301",
+   "company": "Nord Anglia Education",
+   "location": "Al Khor, Al Khor and Al Thakhira, Qatar (Remote)",
+   "posted": "2026-12-27",
+   "subjects": [
+    "كيمياء"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-01T20:55:01Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Secondary Science Teacher",
+   "url": "https://qa.linkedin.com/jobs/view/secondary-science-teacher-at-nord-anglia-education-4497137507",
+   "company": "Nord Anglia Education",
+   "location": "Doha, Doha, Qatar (Remote)",
+   "posted": "2026-12-24",
+   "subjects": [
+    "علوم"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-01T20:55:01Z"
   }
  ]
 }
