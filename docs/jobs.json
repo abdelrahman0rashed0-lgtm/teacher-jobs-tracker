@@ -1,22 +1,23 @@
 {
- "updated": "2027-01-02T02:00:41Z",
+ "updated": "2027-01-02T09:16:24Z",
  "sources": {
   "LinkedIn": {
-   "ok": false,
-   "error": "RuntimeError: all queries refused",
-   "at": "2027-01-02T02:00:41Z"
+   "ok": true,
+   "seen": 10,
+   "fit": 8,
+   "at": "2027-01-02T09:16:24Z"
   },
   "Teach Away": {
    "ok": true,
    "seen": 41,
    "fit": 3,
-   "at": "2027-01-02T02:00:41Z"
+   "at": "2027-01-02T09:16:24Z"
   },
   "Telegram": {
    "ok": true,
    "seen": 40,
    "fit": 0,
-   "at": "2027-01-02T02:00:41Z"
+   "at": "2027-01-02T09:16:24Z"
   }
  },
  "jobs": [
@@ -67,6 +68,67 @@
   },
   {
    "source": "LinkedIn",
+   "title": "A-Level Chemistry Teaching Lead (British Curriculum)",
+   "url": "https://ae.linkedin.com/jobs/view/a-level-chemistry-teaching-lead-british-curriculum-at-edgenie-4507015003",
+   "company": "EdGenie",
+   "location": "Dubai, United Arab Emirates (Remote)",
+   "posted": "2026-12-29",
+   "subjects": [
+    "كيمياء"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Chemistry Teacher – August 2027 start",
+   "url": "https://ae.linkedin.com/jobs/view/chemistry-teacher-%E2%80%93-august-2027-start-at-sunmarke-school-4496333098",
+   "company": "Sunmarke School",
+   "location": "Dubai, United Arab Emirates (Remote)",
+   "posted": "2026-12-29",
+   "subjects": [
+    "كيمياء"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Chemistry Teacher - August 2027",
+   "url": "https://ae.linkedin.com/jobs/view/chemistry-teacher-august-2027-at-gems-education-4505571649",
+   "company": "GEMS Education",
+   "location": "Dubai, Dubai, United Arab Emirates (Remote)",
+   "posted": "2026-12-28",
+   "subjects": [
+    "كيمياء"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Science Teacher (Chemistry or Biology specialism) - August 2027",
+   "url": "https://ae.linkedin.com/jobs/view/science-teacher-chemistry-or-biology-specialism-august-2027-at-gems-education-4505571665",
+   "company": "GEMS Education",
+   "location": "Sharjah, Sharjah Emirate, United Arab Emirates (Remote)",
+   "posted": "2026-12-28",
+   "subjects": [
+    "كيمياء",
+    "علوم"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
    "title": "Teacher of Chemistry & Science",
    "url": "https://qa.linkedin.com/jobs/view/teacher-of-chemistry-science-at-nord-anglia-education-4497789301",
    "company": "Nord Anglia Education",
@@ -82,6 +144,21 @@
   },
   {
    "source": "LinkedIn",
+   "title": "Science Teacher",
+   "url": "https://ae.linkedin.com/jobs/view/science-teacher-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4504257090",
+   "company": "ADNOC Schools – (Education Company inside ADNOC Oil and Gas Group)",
+   "location": "Abu Dhabi Emirate, United Arab Emirates (Remote)",
+   "posted": "2026-12-25",
+   "subjects": [
+    "علوم"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
    "title": "Secondary Science Teacher",
    "url": "https://qa.linkedin.com/jobs/view/secondary-science-teacher-at-nord-anglia-education-4497137507",
    "company": "Nord Anglia Education",
@@ -94,6 +171,51 @@
    "gender": "غير محدد",
    "summary": "",
    "found": "2027-01-01T20:55:01Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Science Teacher (Middle and High School)",
+   "url": "https://ae.linkedin.com/jobs/view/science-teacher-middle-and-high-school-at-mind-base-education-4504453399",
+   "company": "Mind Base Education",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (Remote)",
+   "posted": "2026-12-22",
+   "subjects": [
+    "علوم"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Chemistry Lecturer",
+   "url": "https://ae.linkedin.com/jobs/view/chemistry-lecturer-at-university-of-khorfakkan-4507062197",
+   "company": "University of Khorfakkan",
+   "location": "Dubai, Dubai, United Arab Emirates (Remote)",
+   "posted": "2026-12-21",
+   "subjects": [
+    "كيمياء"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
+  },
+  {
+   "source": "LinkedIn",
+   "title": "Science Teacher - Secondary School (August 2027)",
+   "url": "https://ae.linkedin.com/jobs/view/science-teacher-secondary-school-august-2027-at-the-arbor-school-dubai-4504507507",
+   "company": "The Arbor School Dubai",
+   "location": "Dubai, Dubai, United Arab Emirates (Remote)",
+   "posted": "2026-12-20",
+   "subjects": [
+    "علوم"
+   ],
+   "mode": "أونلاين",
+   "gender": "غير محدد",
+   "summary": "",
+   "found": "2027-01-02T09:16:24Z"
   }
  ]
 }
