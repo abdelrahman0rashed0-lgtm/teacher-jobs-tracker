@@ -1,23 +1,22 @@
 {
- "updated": "2027-01-01T20:55:01Z",
+ "updated": "2027-01-02T02:00:41Z",
  "sources": {
   "LinkedIn": {
-   "ok": true,
-   "seen": 15,
-   "fit": 2,
-   "at": "2027-01-01T20:55:01Z"
+   "ok": false,
+   "error": "RuntimeError: all queries refused",
+   "at": "2027-01-02T02:00:41Z"
   },
   "Teach Away": {
    "ok": true,
    "seen": 41,
    "fit": 3,
-   "at": "2027-01-01T20:55:01Z"
+   "at": "2027-01-02T02:00:41Z"
   },
   "Telegram": {
    "ok": true,
    "seen": 40,
    "fit": 0,
-   "at": "2027-01-01T20:55:01Z"
+   "at": "2027-01-02T02:00:41Z"
   }
  },
  "jobs": [
